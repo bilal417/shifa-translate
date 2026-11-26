@@ -1461,7 +1461,7 @@ function Footer({ t, navigate }) {
         </button>
         <p>Educational information only. It does not replace medical advice.</p>
       </div>
-      <div className="footer-copyright">Copyright © 2026 SHIFA TRANSLATE. All rights reserved.</div>
+      <div className="footer-copyright">Copyright © 2026 SHIFA TRANSLATE. All rights reserved.<span className="powered-by">Powered by <a href="https://dream3.co" target="_blank" rel="noopener noreferrer">Dream 3 Consultancy</a></span></div>
     </footer>
   );
 }

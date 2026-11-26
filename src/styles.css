@@ -2243,3 +2243,8 @@ img {
     aspect-ratio: 16 / 10;
   }
 }
+
+/* Dream 3 credit */
+.footer-copyright .powered-by { display: block; margin-top: 6px; }
+.footer-copyright .powered-by a { color: var(--paper); font-weight: 600; text-decoration: none; }
+.footer-copyright .powered-by a:hover { text-decoration: underline; }
